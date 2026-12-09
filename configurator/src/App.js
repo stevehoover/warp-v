@@ -346,5 +346,5 @@ export function getWarpVFileForCommit(version) {
     return `https://raw.githubusercontent.com/stevehoover/warp-v/${version}/warp-v.tlv`
 }
 
-export const warpVLatestSupportedCommit = "772d9ab34d2df825b2c3850be1bbb52b970c7d2a"
+export const warpVLatestSupportedCommit = "65a13dbd5fad89319c88937346d3880fe49040cd"
 export const warpVLatestVersionCommit = "master"
