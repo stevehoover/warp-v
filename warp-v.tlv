@@ -314,7 +314,7 @@
    if(m5_local, [
       var(warpv_includes, ['./'])   /// or ['./warp-v_includes/']
    ], [
-      var(warpv_includes, ['https://raw.githubusercontent.com/stevehoover/warp-v_includes/429b66f/'])
+      var(warpv_includes, ['https://raw.githubusercontent.com/stevehoover/warp-v_includes/8aee473/'])
    ])
    
    / This is where you configure the CPU.
